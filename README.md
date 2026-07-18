@@ -4,7 +4,7 @@
 
 ### React Native Developer · Mobile App Engineer · Agentic AI Learner
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=700&lines=React+Native+Developer+with+6%2B+years+of+experience;Building+EV+mobility+applications;Exploring+Agentic+AI%2C+RAG%2C+LangGraph+and+MCP)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=700&lines=React+Native+Developer+with+7%2B+years+of+experience;Building+EV+mobility+applications;Exploring+Agentic+AI%2C+RAG%2C+LangGraph+and+MCP)](https://git.io/typing-svg)
 
 [![Profile Views](https://komarev.com/ghpvc/?username=snandan93&style=for-the-badge&color=0e75b6)](https://github.com/snandan93)
 [![GitHub followers](https://img.shields.io/github/followers/snandan93?style=for-the-badge&logo=github&label=Followers)](https://github.com/snandan93?tab=followers)
@@ -14,7 +14,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **React Native developer with 6+ years of experience**, building cross-platform Android and iOS applications. My work focuses on scalable mobile products in the EV mobility ecosystem, and I'm expanding into AI-integrated development with Generative AI, RAG, AI agents, LangGraph and MCP.
+I'm a **React Native developer with 7+ years of experience**, building cross-platform Android and iOS applications. My work focuses on scalable mobile products in the EV mobility ecosystem, and I'm expanding into AI-integrated development with Generative AI, RAG, AI agents, LangGraph and MCP.
 
 - 🔭 Building scalable, production-grade React Native applications
 - 🚗 Working on EV mobility and battery-swapping solutions
@@ -74,10 +74,9 @@ A cross-platform EV mobility application supporting battery swapping, BLE device
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=snandan93&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Shailja's GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=snandan93&layout=compact&hide_border=true&theme=transparent" alt="Shailja's most-used languages" />
-
-<img src="https://streak-stats.demolab.com?user=snandan93&hide_border=true&theme=transparent" alt="Shailja's GitHub contribution streak" />
+[View my contribution graph](https://github.com/snandan93#js-contribution-activity) ·
+[Explore my repositories](https://github.com/snandan93?tab=repositories) ·
+[See my GitHub profile](https://github.com/snandan93)
 
 </div>
 
