@@ -1,94 +1,39 @@
-<div align="center">
+# Shailja Nandan Mishra
 
-# Hi, I'm Shailja Nandan Mishra 👋
+**React Native Engineer · 7+ years in mobile · EV mobility · AI agents (MCP, RAG)**
 
-### React Native Developer · Mobile App Engineer · Agentic AI Learner
+New Delhi, India (Delhi NCR) · Open to senior React Native and mobile + AI roles, remote or NCR · [LinkedIn](https://www.linkedin.com/in/shailjanandanmishra)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=700&lines=React+Native+Developer+with+7%2B+years+of+experience;Building+EV+mobility+applications;Exploring+Agentic+AI%2C+RAG%2C+LangGraph+and+MCP)](https://git.io/typing-svg)
+I build and ship cross-platform Android and iOS apps with React Native and TypeScript. My apps have reached millions of users, and I currently work on EV fleet and battery-swapping apps at Montra Electric (Ti Clean Mobility). Alongside mobile, I build AI agents and MCP servers that connect fleet data to LLMs.
 
-[![Profile Views](https://komarev.com/ghpvc/?username=snandan93&style=for-the-badge&color=0e75b6)](https://github.com/snandan93)
-[![GitHub followers](https://img.shields.io/github/followers/snandan93?style=for-the-badge&logo=github&label=Followers)](https://github.com/snandan93?tab=followers)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shailjanandanmishra)
+## Shipped apps
 
-</div>
+| App | What it is |
+|---|---|
+| **Jiffy by Spencer's** | Grocery delivery app with millions of downloads on Google Play |
+| **Montra Connect** | EV fleet and driver app (10K+ downloads): battery swapping, BLE device communication, maps and vehicle tracking, payments, role-based access |
+| **Vayona Energy PM** | Preventive-maintenance app for wind-site mechanics; offline-first, saves locally and syncs when the network returns |
+| **Nature's Basket (Godrej)** | Grocery retail app |
+| **Print To Point** | Consumer mobile app |
 
-## 👨‍💻 About Me
+I also built and delivered a React Native security app with app-link integration in 5 days.
 
-I'm a **React Native developer with 7+ years of experience**, building cross-platform Android and iOS applications. My work focuses on scalable mobile products in the EV mobility ecosystem, and I'm expanding into AI-integrated development with Generative AI, RAG, AI agents, LangGraph and MCP.
+## Selected projects
 
-- 🔭 Building scalable, production-grade React Native applications
-- 🚗 Working on EV mobility and battery-swapping solutions
-- 🤖 Learning Agentic AI, RAG, LangGraph and Model Context Protocol
-- 🌱 Exploring Python, FastAPI and LLM integrations
-- 🧪 Experienced with Jest and React Native Testing Library
-- 📍 Based in New Delhi, India
-- 💼 Open to React Native and AI-integrated development opportunities
+- **[fleetmind-ai](https://github.com/snandan93/fleetmind-ai)**: Conversational EV fleet assistant. Ask a question in plain English and get an answer from fleet data through MCP servers over MongoDB. React, TypeScript, Gemini, MCP.
+- **[react-native-enterprise-starter](https://github.com/snandan93/react-native-enterprise-starter)**: Production-ready React Native starter with multi-environment config, GitHub Actions CI, and Jest and e2e tests. React Native, TypeScript.
+- **[MapBoxExperiments](https://github.com/snandan93/MapBoxExperiments)**: Map building blocks for fleet tracking: clustering, polygon draw, route draw and trip playback. TypeScript, Mapbox.
+- **[RuViewNative](https://github.com/snandan93/RuViewNative)**: Native Android app for WiFi RSSI presence sensing. Kotlin, Jetpack Compose.
 
-## 🛠️ Technology Stack
+More: [smart-video-compiler](https://github.com/snandan93/smart-video-compiler) (local AI video editor using ffmpeg and Ollama vision) · [sales-agentic-poc](https://github.com/snandan93/sales-agentic-poc) (agentic AI proof of concept in Python)
 
-### Mobile & Frontend
+## Stack
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
+- **Mobile:** React Native, TypeScript, JavaScript, Redux, Kotlin (Jetpack Compose), Swift
+- **Device and platform:** BLE, maps and Mapbox, payments, app links, offline-first sync
+- **Quality:** Jest, React Native Testing Library, GitHub Actions CI
+- **AI and backend:** Python, FastAPI, LLM APIs, AI agents and tool calling, RAG, MCP (Model Context Protocol), LangChain, LangGraph
 
-### State, Testing & Tools
+## Contact
 
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-### AI & Backend — Currently Learning
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![OpenAI](https://img.shields.io/badge/LLM_APIs-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-
-## 🚀 Featured Projects
-
-### EV Fleet Intelligence MCP
-
-An AI-powered platform composed of specialized MCP servers for vehicle sales analytics, fault-code analysis, telematics monitoring and cross-domain fleet insights.
-
-**Technologies:** Python · FastAPI · MCP · JSON · LLM APIs
-
-### AI Wedding Stylist
-
-An AI-powered styling platform that creates recommendations for Haldi, Mehndi, Sangeet, Wedding and Reception events using retrieval and product data.
-
-**Technologies:** Next.js · RAG · MCP · Vector database · Product APIs
-
-### React Native EV Application
-
-A cross-platform EV mobility application supporting battery swapping, BLE device communication, maps and vehicle tracking, payment integrations, role-based access and automated testing.
-
-**Technologies:** React Native · TypeScript · Redux · BLE · Maps · Jest
-
-> Project links, screenshots and live demos will be added as the repositories become public.
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-[View my contribution graph](https://github.com/snandan93#js-contribution-activity) ·
-[Explore my repositories](https://github.com/snandan93?tab=repositories) ·
-[See my GitHub profile](https://github.com/snandan93)
-
-</div>
-
-## 🤝 Let's Connect
-
-I'm interested in React Native engineering, mobile architecture, EV technology and practical AI integrations. Feel free to connect or follow my work.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shailja_Nandan_Mishra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shailjanandanmishra)
-[![GitHub](https://img.shields.io/badge/GitHub-snandan93-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/snandan93)
-
-<div align="center">
-
-### Thanks for visiting! 👋
-
-</div>
+For React Native, mobile architecture or AI-integrated app roles, message me on [LinkedIn](https://www.linkedin.com/in/shailjanandanmishra).
